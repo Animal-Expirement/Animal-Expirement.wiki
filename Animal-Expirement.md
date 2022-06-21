@@ -17,7 +17,7 @@ sino que nos quitaba tiempo para seguir avanzando con el juego.
 
 En conclusión, a pesar de momentos de frustración, estrés y desesperación podemos decir que hemos aprendido en todos los ámbitos trabajados en este práctica ya sea a nivel de implementación, manejar con facilidad el Github (issues,repositorios,,organizaciones,wiki,...) y/o saber trabajar en grupo que también es un factor clave en el futuro.  
 
-Enlace a la GitHub Page:
+Enlace a la GitHub Page: https://animal-expirement.github.io/Animal-Expirement/
 
 Manual del Usuario:
 
